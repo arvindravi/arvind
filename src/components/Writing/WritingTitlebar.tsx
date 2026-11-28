@@ -30,6 +30,8 @@ export function WritingTitlebar({ scrollContainerRef }) {
   }
 
   function getSubscribeButton() {
+    // Hidden on request (2026-11-26); restore the block below to bring it back.
+    return null
     if (data?.viewer?.isAdmin) return null
     return (
       <DialogComponent
